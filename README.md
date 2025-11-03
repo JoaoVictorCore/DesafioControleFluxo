@@ -149,7 +149,7 @@ Executar:
 
 ## 📄 Licença
 Este projeto está licenciado sob a **MIT License**.  
-Veja [LICENSE]()
+Veja [LICENSE](https://github.com/JoaoVictorCore/DesafioControleFluxo/blob/main/LICENSE)
 ### 👨‍💻 Autor
 ### **João Victor**
 💡 Projeto desenvolvido como prática de controle de fluxo e exceções em Java.
